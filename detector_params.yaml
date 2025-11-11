@@ -1,0 +1,13 @@
+# Параметры детектора ArUco маркеров
+
+beacon_detector_node:
+  ros__parameters:
+    # Размер маркера в метрах (измерьте реальный размер в Gazebo)
+    marker_size: 0.07
+    
+    # Публиковать изображение с визуализацией детекций
+    publish_visualization: true
+    
+    # Топики
+    camera_topic: "/camera/image"
+    camera_info_topic: "/camera/camera_info"
